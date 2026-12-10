@@ -1,5 +1,8 @@
 # TestTrail
 
+[![CI](https://github.com/iwang-1/testtrail/actions/workflows/test.yml/badge.svg)](https://github.com/iwang-1/testtrail/actions/workflows/test.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
+
 [![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/) [![dependencies: standard library only](https://img.shields.io/badge/dependencies-stdlib_only-brightgreen)](#)
 
 Which Python tests could reach the code in this commit? TestTrail reads two committed Git trees and prints a shortest import path from each selected test to a changed file. Each path names the revision that supplied the evidence. You can run it against a separate checkout without installing or importing the target project.
